@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Feed Me — Mockup 1 (Side-by-Side Kitchen Workspace)</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; margin: 0; background: #f8f9f5; color: #24352d; }
+    .wrap { max-width: 1040px; margin: 32px auto; padding: 0 24px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .card { background: #fff; border: 1px solid #e6e9df; border-radius: 16px; padding: 24px; }
+    .result { background: #f1f5ec; }
+    .pill { display: inline-block; padding: 6px 10px; border-radius: 999px; border: 1px solid #e6e9df; font-size: 12px; margin: 4px 4px 0 0; }
+    .btn { width: 100%; margin-top: 16px; padding: 12px; border: 0; border-radius: 8px; background: #32734f; color: #fff; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Feed Me — Mockup 1: Split Kitchen Workspace</h1>
+    <p>Left column captures photo/manual/quick-add ingredients and manages the list; right column displays the meal suggestion.</p>
+    <div class="grid">
+      <section class="card">
+        <h2>01. Start with what you have</h2>
+        <p>[Photo upload dropzone up to 10 MB]</p>
+        <p>[Text input + Add ingredient button]</p>
+        <div><span class="pill">+ Eggs</span><span class="pill">+ Spinach</span><span class="pill">+ Cheddar</span></div>
+        <h3>Your ingredients (2)</h3>
+        <ul><li>Eggs [Edit] [Remove]</li><li>Spinach [Edit] [Remove]</li></ul>
+        <button class="btn">Find my meal -></button>
+      </section>
+      <aside class="card result">
+        <h2>Cheesy Spinach Omelet</h2>
+        <p>12 min · Uses 2 of 2 ingredients</p>
+        <h3>Let's cook</h3>
+        <ol><li>Whisk eggs with salt and pepper.</li><li>Wilt spinach, add eggs and cheddar, fold, and serve.</li></ol>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>
