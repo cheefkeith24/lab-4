@@ -9,3 +9,5 @@
 
 ## Change Made
 - *Record at least one concrete UI/copy/UX adjustment made after observing the test.*
+
+My observations is the app is working just like how I intended the interface is not hard to use and I am enjoying the simplicity of it.
